@@ -1,16 +1,93 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Chikamara Obioha</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chikamara Obioha</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0d1321;--paper:#f0ebd8;--teal:#3e5c76;--coral:#748cab;--mint:#f0ebd8}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font:400 18px/1.65 Figtree,system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.1}
+h1{font-size:clamp(2.8rem,7vw,5rem);font-weight:800}
+h2{font-size:clamp(2.2rem,5vw,3.5rem);margin-bottom:24px}
+p{margin-bottom:16px;max-width:60ch}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.wrap{max-width:1100px;margin:auto;padding:0 24px}
+nav{position:sticky;top:0;background:var(--ink);color:#fff;border-bottom:3px solid var(--coral);z-index:1}
+nav .wrap{display:flex;gap:28px;align-items:center;flex-wrap:wrap;padding-top:16px;padding-bottom:16px}
+nav a{text-decoration:none;font-weight:600}
+nav a:hover{color:var(--coral)}
+nav .name{margin-right:auto}
+section{padding:96px 0}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:48px;align-items:center}
+.role{font-size:1.5rem;font-weight:600;color:var(--teal);margin:12px 0 20px}
+svg{width:100%;height:auto}
+#about{background:var(--teal);color:#fff}
+#about h2{color:var(--mint)}
+.dark{background:var(--ink);color:#fff}
+.job{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;border-top:1px solid #ffffff33;padding:32px 0}
+.when{color:var(--coral);font-weight:600}
+.what{grid-column:span 2}
+ul{padding-left:20px}
+.card{background:#f0ebd8;border:2px solid var(--ink);box-shadow:-12px 12px 0 var(--coral);padding:36px;overflow-wrap:anywhere}
+.btn{display:inline-block;background:var(--ink);color:#fff;padding:10px 22px;text-decoration:none;font-weight:600}
+footer{background:var(--ink);color:#fff;padding:28px 0}
+@media(max-width:700px){.what{grid-column:auto}section{padding:64px 0}}
+</style>
 </head>
 <body>
-  <h1>Chikamara Obioha</h1>
-  <p>CS student interested in SWE...</p>
-  <h2>Projects</h2>
-  <p><a href="https://github.com/yourusername/project">Project name</a>: what it does, what you used, what you did.</p>
-  <h2>Contact</h2>
-  <p><a href="mailto:you@example.com">Email</a></p>
+<nav><div class="wrap">
+  <a class="name" href="#top">Chikamara Obioha</a>
+  <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a><a href="resume.pdf">Resume</a>
+</div></nav>
+
+<section id="top"><div class="wrap two">
+  <div>
+    <h1>Chikamara Obioha</h1>
+    <p class="role">Computer science student at Michigan</p>
+    <p>I’m interested in software engineering. I’m an incoming intern at JPMorganChase and an AI/ML research intern in the Weng Lab.</p>
+    <a class="btn" href="#contact">Get in touch</a>
+  </div>
+  <img src="https://gravatar.com/avatar/804430a310b1025ca2a47e8127b3d95bdbad9a894e7d2025eb2cace36a637f96?s=800&amp;d=404" alt="Chikamara Obioha" width="400" height="400" style="width:100%;max-width:380px;height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;justify-self:center;box-shadow:-12px 12px 0 var(--coral)">
+</div></section>
+
+<section id="about"><div class="wrap">
+<h2>About me</h2>
+<p>I’m a computer science engineering student at the University of Michigan, graduating in May 2028. I like building software that is useful to people, from health data pipelines to multilingual websites.</p>
+<p>I work with C++, Python, Java, TypeScript, JavaScript, R, React, Django and MicroPython.</p>
+</div></section>
+
+<section id="experience" class="dark"><div class="wrap">
+<h2>Where I’ve worked</h2>
+<div class="job"><div><div class="when">Summer 2027</div></div><div class="what"><h3>Incoming Software Engineering Intern, JPMorganChase</h3></div></div>
+<div class="job"><div><div class="when">May 2026 to present</div>Columbus, OH</div><div class="what"><h3>Software Engineering Fellow, JPMorganChase</h3><ul><li>Developed a web phonebook with TypeScript, HTML and CSS using reusable components and a modular design.</li></ul></div></div>
+<div class="job"><div><div class="when">Sep 2025 to present</div>Ann Arbor, MI</div><div class="what"><h3>AI/ML Research Intern, Weng Lab</h3><ul><li>Built AI/ML pipelines with LLM-based feature extraction for multimodal health data.</li><li>Combined wearable sensor data with clinical records for predictive modeling.</li><li>Prototyped interactive platforms that turn models into patient-facing tools.</li></ul></div></div>
+<div class="job"><div><div class="when">May to Aug 2025</div>Ann Arbor, MI</div><div class="what"><h3>Web Developer Intern, Washtenaw Interfaith Coalition for Immigrant Rights</h3><ul><li>Built a multilingual website with accessibility resources for 100+ local immigrants.</li><li>Improved mobile engagement and accessibility by 60% with responsive design.</li></ul></div></div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+<h2>Projects</h2>
+<h3>Robotic exoskeleton, Michigan Strength Augmenting Robotics Exoskeletons</h3>
+<p>Programmer since January 2025. I developed a Raspberry Pi monitoring system with a custom GUI for performance metrics, and research gait-based algorithms for an exoskeleton designed to help firefighters.</p>
+<h2 style="margin-top:56px">Leadership</h2>
+<p><b>Campus Ambassador, JPMorganChase.</b> Representing the internship and fellowship programs to prospective students.</p>
+<p><b>Academic Excellence Chair, ColorStack.</b> Study resources for 100+ students, coding bootcamps and interview prep.</p>
+<p><b>Peer Mentor, Women in Science &amp; Engineering Residence Program.</b> Mentored four first-year students.</p>
+<p><b>Committee Member, Girls in EECS.</b> Event planning, scheduling and outreach.</p>
+</div></section>
+
+<section id="contact" style="padding-top:0"><div class="wrap two">
+  <div><h2>Contact me</h2><p>Have a question or an opportunity? I’d love to hear from you.</p></div>
+  <div class="card">
+    <p><a href="mailto:obiohac@umich.edu">obiohac@umich.edu</a></p>
+    <a class="btn" href="mailto:obiohac@umich.edu">Say hello</a>
+  </div>
+</div></section>
+
+<footer><div class="wrap"><a href="https://github.com/chikamara-obioha">GitHub</a> &nbsp; <a href="https://www.linkedin.com/in/chikamara-obioha/">LinkedIn</a></div></footer>
 </body>
 </html>
