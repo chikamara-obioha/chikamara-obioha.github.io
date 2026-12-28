@@ -4,13 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chikamara Obioha</title>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600&family=Montserrat:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 <style>
 :root{--ink:#0d1321;--paper:#f0ebd8;--teal:#3e5c76;--coral:#748cab;--mint:#f0ebd8}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{font:400 18px/1.65 Figtree,system-ui,sans-serif;color:var(--ink);background:var(--paper)}
-h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.1}
+body{font:400 18px/1.65 Lora,Georgia,serif;color:var(--ink);background:var(--paper)}
+h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;line-height:1.1}
 h1{font-size:clamp(2.8rem,7vw,5rem);font-weight:800}
 h2{font-size:clamp(2.2rem,5vw,3.5rem);margin-bottom:24px}
 p{margin-bottom:16px;max-width:60ch}
@@ -37,19 +38,45 @@ ul{padding-left:20px}
 .btn{display:inline-block;background:var(--ink);color:#fff;padding:10px 22px;text-decoration:none;font-weight:600}
 footer{background:var(--ink);color:#fff;padding:28px 0}
 @media(max-width:700px){.what{grid-column:auto}section{padding:64px 0}}
+#contact{background:var(--teal);color:#f0ebd8}
+#contact .card{color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.tile{border:2px solid var(--ink);padding:24px}
+.photo{width:100%;aspect-ratio:4/3;object-fit:cover;margin-bottom:12px}
+form{margin-top:24px}label{display:block;font-weight:600;margin-bottom:12px}
+input,textarea{display:block;width:100%;font:inherit;padding:8px;border:2px solid var(--ink)}
+button{border:0;font:inherit;cursor:pointer}
+.facts{list-style:none;padding:0;margin-bottom:24px}
+.row{display:flex;flex-wrap:wrap;gap:32px;align-items:center;padding:28px 0;border-top:2px solid var(--teal)}
+.row>div{flex:1 1 280px}.row .photo{flex:0 1 320px;margin:0;min-width:0}
+.row:nth-of-type(even) .photo{order:2}
+#about{background:#fff;color:var(--ink)}
+#about h2{color:var(--ink)}
+.about{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:40px}
+@media(min-width:800px){.about{grid-template-columns:1fr 2fr}}
+.facts li{padding:14px 0;border-bottom:1px solid #748cab}
+.social{display:flex;gap:24px;font-weight:600}
+.resume{box-shadow:8px 8px 0 var(--coral);margin-top:8px}
+nav,.facts b,.social,.btn,label,.when,.role{font-family:Montserrat,system-ui,sans-serif}
+button.btn{font-family:Montserrat,system-ui,sans-serif}
+.social{font-size:2rem;margin-top:20px}
+#activities .row{border-top:1px solid #748cab66;padding:56px 0;gap:48px}
+#activities .photo{flex:1 1 320px;max-width:460px;aspect-ratio:4/3;border-radius:6px}
+#activities h3{font-size:1.9rem;margin-bottom:16px}
+#activities{background:#1d2d44;color:#f0ebd8}
 </style>
 </head>
 <body>
 <nav><div class="wrap">
   <a class="name" href="#top">Chikamara Obioha</a>
-  <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a><a href="resume.pdf">Resume</a>
+  <a href="#about">About</a><a href="#education">Education</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#activities">Activities</a><a href="#contact">Contact</a><a href="resume.pdf">Resume</a>
 </div></nav>
 
 <section id="top"><div class="wrap two">
   <div>
-    <h1>Chikamara Obioha</h1>
+    <h1>Hi, I’m Chikamara</h1>
     <p class="role">Computer science student at Michigan</p>
-    <p>I’m interested in software engineering. I’m an incoming intern at JPMorganChase and an AI/ML research intern in the Weng Lab.</p>
+    <p>I’m interested in software engineering. I’m an incoming intern at JPMorganChase.</p>
     <a class="btn" href="#contact">Get in touch</a>
   </div>
   <img src="https://gravatar.com/avatar/804430a310b1025ca2a47e8127b3d95bdbad9a894e7d2025eb2cace36a637f96?s=800&amp;d=404" alt="Chikamara Obioha" width="400" height="400" style="width:100%;max-width:380px;height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;justify-self:center;box-shadow:-12px 12px 0 var(--coral)">
@@ -57,34 +84,61 @@ footer{background:var(--ink);color:#fff;padding:28px 0}
 
 <section id="about"><div class="wrap">
 <h2>About me</h2>
-<p>I’m a computer science engineering student at the University of Michigan, graduating in May 2028. I like building software that is useful to people, from health data pipelines to multilingual websites.</p>
+<div class="about"><div><ul class="facts"><li><b>Name:</b> Chikamara Obioha</li><li><b>School:</b> University of Michigan</li><li><b>Major:</b> Computer Science &amp; Engineering</li><li><b>Graduating:</b> May 2028</li></ul><div class="social"><a href="https://github.com/chikamara-obioha" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a> <a href="https://www.linkedin.com/in/chikamara-obioha/" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a></div></div>
+<div><p>Hey, I’m a computer science student at UMich who loves solving problems and exploring where technology can take us. My interests span software engineering, AI/ML, and the intersection of technology and healthcare.</p>
+<p>I’ve had the opportunity to work on everything from full-stack applications and AI-powered tools to hands-on engineering projects. I’m always excited to turn creative ideas into something tangible.</p>
+<p>When I’m not coding, you can probably find me playing an instrument, in the movie theatre, or working on my next creative project. I’m a big believer that curiosity shouldn’t stop at the keyboard!</p>
 <p>I work with C++, Python, Java, TypeScript, JavaScript, R, React, Django and MicroPython.</p>
+<a class="btn resume" href="resume.pdf">Download resume</a></div></div>
+</div></section>
+
+<section id="education"><div class="wrap">
+<h2>Education</h2>
+<h3>University of Michigan, College of Engineering</h3>
+<p>B.S.E. in Computer Science &amp; Engineering, expected May 2028</p>
+<p><b>Coursework:</b> Data Structures &amp; Algorithms, Intro to Computer Programming, Data Science, Discrete Math, Differential Equations, Calculus I and II</p>
 </div></section>
 
 <section id="experience" class="dark"><div class="wrap">
 <h2>Where I’ve worked</h2>
 <div class="job"><div><div class="when">Summer 2027</div></div><div class="what"><h3>Incoming Software Engineering Intern, JPMorganChase</h3></div></div>
-<div class="job"><div><div class="when">May 2026 to present</div>Columbus, OH</div><div class="what"><h3>Software Engineering Fellow, JPMorganChase</h3><ul><li>Developed a web phonebook with TypeScript, HTML and CSS using reusable components and a modular design.</li></ul></div></div>
-<div class="job"><div><div class="when">Sep 2025 to present</div>Ann Arbor, MI</div><div class="what"><h3>AI/ML Research Intern, Weng Lab</h3><ul><li>Built AI/ML pipelines with LLM-based feature extraction for multimodal health data.</li><li>Combined wearable sensor data with clinical records for predictive modeling.</li><li>Prototyped interactive platforms that turn models into patient-facing tools.</li></ul></div></div>
+<div class="job"><div><div class="when">May 2026 to Aug 2026</div>Columbus, OH</div><div class="what"><h3>Software Engineering Fellow, JPMorganChase</h3><ul><li>Developed a web phonebook with TypeScript, HTML and CSS using reusable components and a modular design.</li></ul></div></div>
+<div class="job"><div><div class="when">Sep 2025 to Oct 2026</div>Ann Arbor, MI</div><div class="what"><h3>AI/ML Research Intern, Weng Lab</h3><ul><li>Built AI/ML pipelines with LLM-based feature extraction for multimodal health data.</li><li>Combined wearable sensor data with clinical records for predictive modeling.</li><li>Prototyped interactive platforms that turn models into patient-facing tools.</li></ul></div></div>
 <div class="job"><div><div class="when">May to Aug 2025</div>Ann Arbor, MI</div><div class="what"><h3>Web Developer Intern, Washtenaw Interfaith Coalition for Immigrant Rights</h3><ul><li>Built a multilingual website with accessibility resources for 100+ local immigrants.</li><li>Improved mobile engagement and accessibility by 60% with responsive design.</li></ul></div></div>
 </div></section>
 
 <section id="projects"><div class="wrap">
 <h2>Projects</h2>
-<h3>Robotic exoskeleton, Michigan Strength Augmenting Robotics Exoskeletons</h3>
-<p>Programmer since January 2025. I developed a Raspberry Pi monitoring system with a custom GUI for performance metrics, and research gait-based algorithms for an exoskeleton designed to help firefighters.</p>
-<h2 style="margin-top:56px">Leadership</h2>
-<p><b>Campus Ambassador, JPMorganChase.</b> Representing the internship and fellowship programs to prospective students.</p>
-<p><b>Academic Excellence Chair, ColorStack.</b> Study resources for 100+ students, coding bootcamps and interview prep.</p>
-<p><b>Peer Mentor, Women in Science &amp; Engineering Residence Program.</b> Mentored four first-year students.</p>
-<p><b>Committee Member, Girls in EECS.</b> Event planning, scheduling and outreach.</p>
+<div class="grid">
+<div class="tile"><h3>Wearable Arm Monitor for Exoskeleton</h3><p>A monitoring system and custom GUI for an exoskeleton designed to help firefighters, with research on gait-based algorithms.</p><p><b>Raspberry Pi</b></p></div>
+<div class="tile"><h3>Web Phonebook</h3><p>A phonebook app with reusable components and a modular design, built during my JPMorganChase fellowship.</p><p><b>TypeScript, HTML, CSS</b></p></div>
+<div class="tile"><h3>Multilingual Community Website</h3><p>Accessibility resources for 100+ local immigrants, built for the Washtenaw Interfaith Coalition for Immigrant Rights.</p><p><b>Web development, responsive design</b></p></div>
+<div class="tile"><h3>This portfolio</h3><p>A personal site hosted on GitHub Pages.</p><p><b>HTML, CSS</b></p><a href="https://github.com/chikamara-obioha/chikamara-obioha.github.io">View the code</a></div>
+</div>
 </div></section>
 
-<section id="contact" style="padding-top:0"><div class="wrap two">
-  <div><h2>Contact me</h2><p>Have a question or an opportunity? I’d love to hear from you.</p></div>
+<section id="activities"><div class="wrap">
+<h2>Extracurriculars</h2>
+<div class="row"><img class="photo" src="ambassador.jpg" alt="JPMorganChase Campus Ambassador" onerror="this.remove()"><div><h3>JPMorganChase Campus Ambassador</h3><p>Representing the internship and fellowship programs to prospective students.</p></div></div>
+<div class="row"><img class="photo" src="wise.jpg" alt="WISE Residence Program" onerror="this.remove()"><div><h3>WISE Residence Program</h3><p>Peer Mentor. Mentored four first-year students. I also studied abroad in South Africa through WISE, learning under U-M GCC instruction and from local professors at the University of Cape Town while building cross-cultural communication skills.</p></div></div>
+<div class="row"><img class="photo" src="colorstack.jpg" alt="ColorStack" onerror="this.remove()"><div><h3>ColorStack</h3><p>Academic Excellence Chair. Study resources, coding bootcamps and interview prep.</p></div></div>
+<div class="row"><img class="photo" src="starx.jpg" alt="The STARX team posing together with an exoskeleton"><div><h3>Michigan STARX</h3><p>Michigan Strength Augmenting Robotic Exoskeletons is a project team building a robotic exoskeleton to support firefighters’ strength, mobility and endurance.</p><p>As a programmer since January 2025, I developed a Raspberry Pi monitoring system with a custom GUI and research gait-based algorithms.</p></div></div>
+<div class="row"><img class="photo" src="phirho.jpg" alt="Phi Sigma Rho" onerror="this.remove()"><div><h3>Phi Sigma Rho</h3><p>Member.</p></div></div>
+<div class="row"><img class="photo" src="chorale.jpg" alt="Arts Chorale" onerror="this.remove()"><div><h3>Arts Chorale</h3><p>Member.</p></div></div>
+<div class="row"><img class="photo" src="nsbe.jpg" alt="National Society of Black Engineers" onerror="this.remove()"><div><h3>National Society of Black Engineers (NSBE)</h3><p>Member.</p></div></div>
+<div class="row"><img class="photo" src="geecs.jpg" alt="Girls in EECS" onerror="this.remove()"><div><h3>Girls in EECS</h3><p>Committee Member. Event planning and outreach.</p></div></div>
+</div></section>
+
+<section id="contact"><div class="wrap two">
+  <div><h2>Contact me</h2><p>I’m always open to new ideas, interesting conversations, and exciting opportunities. Whether you’d like to collaborate on a project, talk tech, or just say hello, my inbox is always open!</p></div>
   <div class="card">
     <p><a href="mailto:obiohac@umich.edu">obiohac@umich.edu</a></p>
     <a class="btn" href="mailto:obiohac@umich.edu">Say hello</a>
+<form id="form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+<label>Name<input name="name" required></label><label>Email<input type="email" name="email" required></label><label>Message<textarea name="message" rows="4" required></textarea></label>
+<button class="btn" type="submit">Send message</button></form>
+<script>var f=document.getElementById('form');if(f.action.includes('YOUR_FORM_ID'))f.hidden=true;</script>
+
   </div>
 </div></section>
 
